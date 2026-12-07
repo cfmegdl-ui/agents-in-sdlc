@@ -84,7 +84,11 @@ export default defineConfig({
               label: 'GitHub Copilot app',
               collapsed: true,
               translations: {
+                'es-ES': 'Aplicación GitHub Copilot',
+                'ja-JP': 'GitHub Copilot アプリ',
                 'ko-KR': 'GitHub Copilot 앱',
+                'pt-BR': 'Aplicativo GitHub Copilot',
+                'zh-CN': 'GitHub Copilot 应用',
               },
               items: [
                 {
@@ -536,14 +540,22 @@ export default defineConfig({
           label: 'Real-world development',
           collapsed: true,
           translations: {
+            'es-ES': 'Desarrollo en situaciones reales',
+            'ja-JP': '実世界での開発',
             'ko-KR': '실제 개발',
+            'pt-BR': 'Desenvolvimento no mundo real',
+            'zh-CN': '实际开发',
           },
           items: [
             {
               label: 'Overview',
               link: '/real-world-development/',
               translations: {
+                'es-ES': 'Descripción general',
+                'ja-JP': '概要',
                 'ko-KR': '개요',
+                'pt-BR': 'Visão geral',
+                'zh-CN': '概述',
               },
             },
             {
@@ -845,7 +857,11 @@ export default defineConfig({
               label: 'GitHub Copilot cloud agent',
               collapsed: true,
               translations: {
+                'es-ES': 'Agente en la nube de GitHub Copilot',
+                'ja-JP': 'GitHub Copilot クラウドエージェント',
                 'ko-KR': 'GitHub Copilot 클라우드 에이전트',
+                'pt-BR': 'Agente de nuvem do GitHub Copilot',
+                'zh-CN': 'GitHub Copilot 云端智能体',
               },
               items: [
                 {
@@ -903,7 +919,11 @@ export default defineConfig({
               label: 'Visual Studio Code',
               collapsed: true,
               translations: {
+                'es-ES': 'Visual Studio Code',
+                'ja-JP': 'Visual Studio Code',
                 'ko-KR': 'Visual Studio Code',
+                'pt-BR': 'Visual Studio Code',
+                'zh-CN': 'Visual Studio Code',
               },
               items: [
                 {
